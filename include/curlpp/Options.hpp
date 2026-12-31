@@ -307,6 +307,9 @@ namespace options
 	typedef curlpp::OptionTrait<bool, CURLOPT_FORBID_REUSE> ForbidReuse;
 	typedef curlpp::OptionTrait<long, CURLOPT_CONNECTTIMEOUT> ConnectTimeout;
 	typedef curlpp::OptionTrait<long, CURLOPT_IPRESOLVE> IpResolve;
+	#if LIBCURL_VERSION_NUM >= 0x073600
+		typedef curlpp::OptionTrait<long, CURLOPT_SUPPRESS_CONNECT_HEADERS> SuppressConnectHeader;
+	#endif
 
 
 	/**
